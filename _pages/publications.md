@@ -133,6 +133,16 @@ _IEEE Robotics and Automation Letters (RA-L)_, 2023. <br>
 
 
 ## Preprints
+1. Gouki Minegishi, Jingyuan Feng, <u>Hiroki Furuta</u>, Takeshi Kojima, Yusuke Iwasawa, Yutaka Matsuo. <br>
+**Who Is the Influencer? Consensus Dynamics in Multi-Agent Systems** <br>
+_arXiv preprint arXiv:2610.31105_, 2026. <br>
+[[arxiv](https://arxiv.org/abs/2610.31105)]
+
+1. Daisuke Oba, <u>Hiroki Furuta</u>, Naoaki Okazaki. <br>
+**BCT: Bayes-Consistent Tempering for Flow Language Models** <br>
+_arXiv preprint arXiv:2610.27641_, 2026. <br>
+[[arxiv](https://arxiv.org/abs/2610.27641)] [[website](https://daioba.github.io/bct/)]
+
 1. Gouki Minegishi, <u>Hiroki Furuta</u>, Takeshi Kojima, Yusuke Iwasawa, Yutaka Matsuo. <br>
 **Matching Object or Relation? Tracing Abstract Reasoning Inside VLMs** <br>
 _arXiv preprint arXiv:2610.07646_, 2026. <br>

@@ -32,6 +32,16 @@ Core Contributor / Proactive dialogue for gaming assistant. <br>
 
 
 ## Recent Preprints
+1. Gouki Minegishi, Jingyuan Feng, <u>Hiroki Furuta</u>, Takeshi Kojima, Yusuke Iwasawa, Yutaka Matsuo. <br>
+**Who Is the Influencer? Consensus Dynamics in Multi-Agent Systems** <br>
+_arXiv preprint arXiv:2610.31105_, 2026. <br>
+[[arxiv](https://arxiv.org/abs/2610.31105)]
+
+1. Daisuke Oba, <u>Hiroki Furuta</u>, Naoaki Okazaki. <br>
+**BCT: Bayes-Consistent Tempering for Flow Language Models** <br>
+_arXiv preprint arXiv:2610.27641_, 2026. <br>
+[[arxiv](https://arxiv.org/abs/2610.27641)] [[website](https://daioba.github.io/bct/)]
+
 1. Gouki Minegishi, <u>Hiroki Furuta</u>, Takeshi Kojima, Yusuke Iwasawa, Yutaka Matsuo. <br>
 **Matching Object or Relation? Tracing Abstract Reasoning Inside VLMs** <br>
 _arXiv preprint arXiv:2610.07646_, 2026. <br>
@@ -46,11 +56,6 @@ _arXiv preprint arXiv:2609.37709_, 2026. <br>
 **AutoRef: Harness Optimization for Agentic Multi-Reference Image Generation** <br>
 _arXiv preprint arXiv:2609.35530_, 2026. <br>
 [[arxiv](https://arxiv.org/abs/2609.35530)] [[code](https://github.com/KuOnoda/AutoRef)]
-
-1. Daisuke Oba, <u>Hiroki Furuta</u>, Naoaki Okazaki. <br>
-**Drifting Objectives for Refining Discrete Diffusion Language Models** <br>
-_arXiv preprint arXiv:2605.19470_, 2026. <br>
-[[arxiv](https://arxiv.org/abs/2605.19470)] [[website](https://daioba.github.io/tokendrift/)]
 
 
 ## Recent Publications
