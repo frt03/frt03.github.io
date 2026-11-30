@@ -133,6 +133,11 @@ _IEEE Robotics and Automation Letters (RA-L)_, 2023. <br>
 
 
 ## Preprints
+1. Kai Yamashita, Shohei Taniguchi, <u>Hiroki Furuta</u>, Masahiro Suzuki, Yutaka Matsuo. <br>
+**Policy Optimization With Multiple Verifiers via Pareto Rankings** <br>
+_arXiv preprint arXiv:2611.19064_, 2026. <br>
+[[arxiv](https://arxiv.org/abs/2611.19064)]
+
 1. Gouki Minegishi, Jingyuan Feng, <u>Hiroki Furuta</u>, Takeshi Kojima, Yusuke Iwasawa, Yutaka Matsuo. <br>
 **Who Is the Influencer? Consensus Dynamics in Multi-Agent Systems** <br>
 _arXiv preprint arXiv:2610.31105_, 2026. <br>

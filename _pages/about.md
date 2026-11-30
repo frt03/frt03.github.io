@@ -20,18 +20,23 @@ My recent research interest is around **Multimodal Understanding and Generation*
 ## Recent Projects
 1. **Gemini Omni 1.0 Flash** <br>
 Core Contributor / diffusion RL. <br>
-[[website]](https://deepmind.google/models/gemini-omni/)
+[[website](https://deepmind.google/models/gemini-omni/)]
 
 1. **Veo 3.1** <br>
 Core Contributor / Leading diffusion RL efforts for voice referencing. <br>
-[[website]](https://deepmind.google/models/veo/)
+[[website](https://deepmind.google/models/veo/)]
 
 1. **Project Astra / Gemini Live** <br>
 Core Contributor / Proactive dialogue for gaming assistant. <br>
-[[website]](https://deepmind.google/models/project-astra/)
+[[website](https://deepmind.google/models/project-astra/)]
 
 
 ## Recent Preprints
+1. Kai Yamashita, Shohei Taniguchi, <u>Hiroki Furuta</u>, Masahiro Suzuki, Yutaka Matsuo. <br>
+**Policy Optimization With Multiple Verifiers via Pareto Rankings** <br>
+_arXiv preprint arXiv:2611.19064_, 2026. <br>
+[[arxiv](https://arxiv.org/abs/2611.19064)]
+
 1. Gouki Minegishi, Jingyuan Feng, <u>Hiroki Furuta</u>, Takeshi Kojima, Yusuke Iwasawa, Yutaka Matsuo. <br>
 **Who Is the Influencer? Consensus Dynamics in Multi-Agent Systems** <br>
 _arXiv preprint arXiv:2610.31105_, 2026. <br>
