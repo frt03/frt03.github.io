@@ -8,6 +8,21 @@ author_profile: true
 
 
 ## Conference Publications
+1. Gouki Minegishi, Jingyuan Feng, <u>Hiroki Furuta</u>, Takeshi Kojima, Yusuke Iwasawa, Yutaka Matsuo. <br>
+**Who Is the Influencer? Consensus Dynamics in Multi-Agent Systems** <br>
+_International Conference on Learning Representations (ICLR 2027)_. <br>
+[[arxiv](https://arxiv.org/abs/2610.31105)]
+
+1. Daisuke Oba, <u>Hiroki Furuta</u>, Naoaki Okazaki. <br>
+**BCT: Bayes-Consistent Tempering for Flow Language Models** <br>
+_International Conference on Learning Representations (ICLR 2027)_. <br>
+[[arxiv](https://arxiv.org/abs/2610.27641)] [[website](https://daioba.github.io/bct/)]
+
+1. Yuta Oshima, Ku Onoda, Yusuke Iwasawa, Masahiro Suzuki, Yutaka Matsuo, <u>Hiroki Furuta</u>. <br>
+**AutoRef: Harness Optimization for Agentic Multi-Reference Image Generation** <br>
+_International Conference on Learning Representations (ICLR 2027)_. <br>
+[[arxiv](https://arxiv.org/abs/2609.35530)] [[code](https://github.com/KuOnoda/AutoRef)]
+
 1. Daisuke Oba, <u>Hiroki Furuta</u>, Naoaki Okazaki. <br>
 **Diffusion-State Policy Optimization for Masked Diffusion Language Models** <br>
 _Neural Information Processing Systems (NeurIPS 2026)_. <br>
@@ -143,25 +158,10 @@ _arXiv preprint arXiv:2611.19064_, 2026. <br>
 _arXiv preprint arXiv:2610.31105_, 2026. <br>
 [[arxiv](https://arxiv.org/abs/2610.31105)]
 
-1. Daisuke Oba, <u>Hiroki Furuta</u>, Naoaki Okazaki. <br>
-**BCT: Bayes-Consistent Tempering for Flow Language Models** <br>
-_arXiv preprint arXiv:2610.27641_, 2026. <br>
-[[arxiv](https://arxiv.org/abs/2610.27641)] [[website](https://daioba.github.io/bct/)]
-
-1. Gouki Minegishi, <u>Hiroki Furuta</u>, Takeshi Kojima, Yusuke Iwasawa, Yutaka Matsuo. <br>
-**Matching Object or Relation? Tracing Abstract Reasoning Inside VLMs** <br>
-_arXiv preprint arXiv:2610.07646_, 2026. <br>
-[[arxiv](https://arxiv.org/abs/2610.07646)]
-
 1. Yuta Oshima, Masakazu Yoshimura, Masahiro Suzuki, Yutaka Matsuo, <u>Hiroki Furuta</u>. <br>
 **VIF-Bench: Evaluating Visual Instruction Following in Multi-Reference Image Generation** <br>
 _arXiv preprint arXiv:2609.37709_, 2026. <br>
 [[arxiv](https://arxiv.org/abs/2609.37709)] [[code](https://github.com/shim0114/VIF-Bench)] [[HuggingFace](https://huggingface.co/datasets/shim0114/VIF-Bench)]
-
-1. Yuta Oshima, Ku Onoda, Yusuke Iwasawa, Masahiro Suzuki, Yutaka Matsuo, <u>Hiroki Furuta</u>. <br>
-**AutoRef: Harness Optimization for Agentic Multi-Reference Image Generation** <br>
-_arXiv preprint arXiv:2609.35530_, 2026. <br>
-[[arxiv](https://arxiv.org/abs/2609.35530)] [[code](https://github.com/KuOnoda/AutoRef)]
 
 1. Daisuke Oba, <u>Hiroki Furuta</u>, Naoaki Okazaki. <br>
 **Drifting Objectives for Refining Discrete Diffusion Language Models** <br>

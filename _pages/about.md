@@ -37,16 +37,6 @@ Core Contributor / Proactive dialogue for gaming assistant. <br>
 _arXiv preprint arXiv:2611.19064_, 2026. <br>
 [[arxiv](https://arxiv.org/abs/2611.19064)]
 
-1. Gouki Minegishi, Jingyuan Feng, <u>Hiroki Furuta</u>, Takeshi Kojima, Yusuke Iwasawa, Yutaka Matsuo. <br>
-**Who Is the Influencer? Consensus Dynamics in Multi-Agent Systems** <br>
-_arXiv preprint arXiv:2610.31105_, 2026. <br>
-[[arxiv](https://arxiv.org/abs/2610.31105)]
-
-1. Daisuke Oba, <u>Hiroki Furuta</u>, Naoaki Okazaki. <br>
-**BCT: Bayes-Consistent Tempering for Flow Language Models** <br>
-_arXiv preprint arXiv:2610.27641_, 2026. <br>
-[[arxiv](https://arxiv.org/abs/2610.27641)] [[website](https://daioba.github.io/bct/)]
-
 1. Gouki Minegishi, <u>Hiroki Furuta</u>, Takeshi Kojima, Yusuke Iwasawa, Yutaka Matsuo. <br>
 **Matching Object or Relation? Tracing Abstract Reasoning Inside VLMs** <br>
 _arXiv preprint arXiv:2610.07646_, 2026. <br>
@@ -57,13 +47,23 @@ _arXiv preprint arXiv:2610.07646_, 2026. <br>
 _arXiv preprint arXiv:2609.37709_, 2026. <br>
 [[arxiv](https://arxiv.org/abs/2609.37709)] [[code](https://github.com/shim0114/VIF-Bench)] [[HuggingFace](https://huggingface.co/datasets/shim0114/VIF-Bench)]
 
-1. Yuta Oshima, Ku Onoda, Yusuke Iwasawa, Masahiro Suzuki, Yutaka Matsuo, <u>Hiroki Furuta</u>. <br>
-**AutoRef: Harness Optimization for Agentic Multi-Reference Image Generation** <br>
-_arXiv preprint arXiv:2609.35530_, 2026. <br>
-[[arxiv](https://arxiv.org/abs/2609.35530)] [[code](https://github.com/KuOnoda/AutoRef)]
-
 
 ## Recent Publications
+1. Gouki Minegishi, Jingyuan Feng, <u>Hiroki Furuta</u>, Takeshi Kojima, Yusuke Iwasawa, Yutaka Matsuo. <br>
+**Who Is the Influencer? Consensus Dynamics in Multi-Agent Systems** <br>
+_International Conference on Learning Representations (ICLR 2027)_. <br>
+[[arxiv](https://arxiv.org/abs/2610.31105)]
+
+1. Daisuke Oba, <u>Hiroki Furuta</u>, Naoaki Okazaki. <br>
+**BCT: Bayes-Consistent Tempering for Flow Language Models** <br>
+_International Conference on Learning Representations (ICLR 2027)_. <br>
+[[arxiv](https://arxiv.org/abs/2610.27641)] [[website](https://daioba.github.io/bct/)]
+
+1. Yuta Oshima, Ku Onoda, Yusuke Iwasawa, Masahiro Suzuki, Yutaka Matsuo, <u>Hiroki Furuta</u>. <br>
+**AutoRef: Harness Optimization for Agentic Multi-Reference Image Generation** <br>
+_International Conference on Learning Representations (ICLR 2027)_. <br>
+[[arxiv](https://arxiv.org/abs/2609.35530)] [[code](https://github.com/KuOnoda/AutoRef)]
+
 1. Daisuke Oba, <u>Hiroki Furuta</u>, Naoaki Okazaki. <br>
 **Diffusion-State Policy Optimization for Masked Diffusion Language Models** <br>
 _Neural Information Processing Systems (NeurIPS 2026)_. <br>
@@ -84,20 +84,15 @@ _The 64th Annual Meeting of the Association for Computational Linguistics (ACL 2
 _The IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR 2026)_. <br>
 [[arxiv](https://arxiv.org/abs/2511.22989)] [[code](https://github.com/matsuolab/multibanana/)] [[HuggingFace](https://huggingface.co/datasets/kohsei/MultiBanana-Benchmark)]
 
-1. Gouki Minegishi, <u>Hiroki Furuta</u>, Takeshi Kojima, Yusuke Iwasawa, Yutaka Matsuo. <br>
-**Topology of Reasoning: Understanding Large Reasoning Models through Reasoning Graph Properties**  <br>
-_Neural Information Processing Systems (NeurIPS 2025)_. <br>
-[[arxiv](https://arxiv.org/abs/2506.05744)]
-
-1. Yuta Oshima, Masahiro Suzuki, Yutaka Matsuo, <u>Hiroki Furuta</u>. <br>
-**Inference-Time Text-to-Video Alignment with Diffusion Latent Beam Search** <br>
-_Neural Information Processing Systems (NeurIPS 2025)_. <br>
-[[arxiv](https://arxiv.org/abs/2501.19252)]
-
 
 ## Selected Publications
 
 Please see [Publications](./publications.md) or [Google Scholar](https://scholar.google.com/citations?user=M0OhM1UAAAAJ&hl=en) for the full list of publications.
+
+1. Yuta Oshima, Ku Onoda, Yusuke Iwasawa, Masahiro Suzuki, Yutaka Matsuo, <u>Hiroki Furuta</u>. <br>
+**AutoRef: Harness Optimization for Agentic Multi-Reference Image Generation** <br>
+_International Conference on Learning Representations (ICLR 2027)_. <br>
+[[arxiv](https://arxiv.org/abs/2609.35530)] [[code](https://github.com/KuOnoda/AutoRef)]
 
 1. Gouki Minegishi, Jingyuan Feng, <u>Hiroki Furuta</u>, Takeshi Kojima, Yusuke Iwasawa, Yutaka Matsuo. <br>
 **Emergent Analogical Reasoning in Transformers** <br>
